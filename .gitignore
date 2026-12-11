@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs and reports
+*.log
+*.pcap
+*.pcapng
+*.db
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Backup files
+*.bak
+*.tmp
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
